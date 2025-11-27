@@ -1,0 +1,128 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: #FFFFFF;
+    width: 100vw;
+    height: 10vh;
+}
+
+/* #FAFAFA */
+.wrapper {
+    background-color: #FAFAFA;
+    width: 600px;
+    margin: 150px auto;
+    padding: 1rem;
+    border-radius: .5rem
+}
+
+/* Header */
+
+header {
+    position: relative;
+    margin-bottom: 1rem;
+}
+
+header .avatar {
+    width: 150px;
+    height: 150px;
+    padding: .25rem;
+    border-radius: 50%;
+    margin: auto;
+    position: relative;
+    background-color: #50AADC;
+}
+
+header .avatar i {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 5rem;
+    color: white;
+    font-weight: bold;
+}
+
+header button {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 25px;
+    height: 25px;
+    background-color: transparent;
+    border: none;
+    font-weight: bolder;
+    cursor: pointer;
+    border: 1px solid #000;
+    border-radius: 50%;
+}
+
+
+/* main */
+
+main .input-box {
+    width: 100%;
+    margin-top: 1rem;
+}
+
+main .input-box label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: .25rem;
+}
+
+main .input-box input {
+    width: 100%;
+    padding: 15px 1rem;
+}
+
+main .input-box.remember-me input {
+    display: inline-block;
+    width: auto;
+}
+
+main .input-box.remember-me label {
+    display: inline-block;
+    margin-left: 15px;
+}
+
+
+main .input-box input[type="submit"] {
+    background-color: #50AADC;
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+main footer {
+    background-color: #F0F0F0;
+}
+
+main footer.input-box.cancel-forgot {
+    padding: 10px;
+}
+
+main footer.input-box.cancel-forgot button {
+    display: inline-block;
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 1rem 1.5rem;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+main .input-box.cancel-forgot span {
+    display: inline-block;
+    width: 75%;
+    margin-top: .95rem;
+    text-align: right;
+}

@@ -1,0 +1,69 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+}
+
+.wrapper {
+    width: 100vw;
+    height: 100vh;
+    padding: 12rem 3.5rem;
+    position: relative;
+}
+
+.wrapper aside,
+.wrapper main {
+    display: inline-block;
+}
+
+.wrapper aside {
+    background-color: #8CD2FF;
+    width: 45%;
+    border-radius: 5px;
+    margin-right: 1rem;
+}
+
+.wrapper aside h2 {
+    padding: 1.5rem .49rem;
+}
+
+.wrapper aside ul {
+    padding: .49rem;
+    width: 100%;
+}
+
+.wrapper aside .input-wrapper {
+    width: 100%;
+}
+
+.wrapper aside .input-wrapper input {
+    width: 100%;
+    border: none;
+    outline: none;
+    padding: 1rem;
+}
+
+.wrapper aside ul li {
+    list-style-type: none;
+    margin: 20px 0px;
+}
+
+.wrapper main {
+    width: 40%;
+    vertical-align: top;
+}
+
+
+.wrapper main h2 {
+    padding-top: 35px;
+    margin-bottom: .5rem;
+}
+
+.wrapper main p {
+    line-height: 2;
+    font-weight: 500;
+}
